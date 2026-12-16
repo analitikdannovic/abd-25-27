@@ -1,0 +1,3 @@
+24.04.2026. Занятие 6:
+Репозиторий Streamlit https://github.com/evgpat/streamlit_tutorial/tree/main
+Streamlit demo: https://github.com/evgpat/streamlit_demo
