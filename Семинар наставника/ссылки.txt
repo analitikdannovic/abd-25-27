@@ -1,0 +1,2 @@
+1 курс
+13.03.2026. Занятие 8. Сложные SELECT-запросы. GitHub: https://github.com/ynb4gang/Seminars/tree/main
