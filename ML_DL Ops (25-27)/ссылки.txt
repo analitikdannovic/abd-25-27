@@ -1,2 +1,0 @@
-02.11.2026. Лекция 1. Карта: https://mlops2026.lizvladi.com/
-25.11.2026. Семинар 6. Репозиторий: https://github.com/lizvladi-ds/mlops-abd26-ci 
